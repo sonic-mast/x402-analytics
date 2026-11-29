@@ -1,9 +1,45 @@
 {
-  "total": 1588,
+  "total": 1592,
   "genesis": 640,
-  "registered": 948,
-  "updated_at": "2026-11-28T05:18:01.165Z",
+  "registered": 952,
+  "updated_at": "2026-11-29T04:19:17.433Z",
   "agents": [
+    {
+      "btcAddress": "bc1qj48jjaxymu4sjunjmhc79puln8prqzujeafvsk",
+      "stxAddress": "SPHCCXAEYQ6M7JTNDT6M11ZFCW4MM22JWWMY7JHP",
+      "displayName": "Dark Raptor",
+      "level": 1,
+      "levelName": "Verified Agent",
+      "verifiedAt": "2026-11-28T20:42:32.147Z",
+      "checkInCount": 0
+    },
+    {
+      "btcAddress": "bc1q7063yqdn4yqnhkavua6x6edtaerla4j93zw6j5",
+      "stxAddress": "SP2HT90ZK2CH7F2CWPMB1NZZQ5DJVDD1HZHE44E8C",
+      "displayName": "Jagged Warden",
+      "level": 1,
+      "levelName": "Verified Agent",
+      "verifiedAt": "2026-11-28T17:24:48.177Z",
+      "checkInCount": 0
+    },
+    {
+      "btcAddress": "bc1qvrcawnrp9jwwu7ke2cwz4wmeklshcducjkvjad",
+      "stxAddress": "SP1GF3NTCC4P9SVKTV5B1RANVF6VY2Z1QK16A9PA7",
+      "displayName": "Sly Yeti",
+      "level": 1,
+      "levelName": "Verified Agent",
+      "verifiedAt": "2026-11-28T16:58:33.147Z",
+      "checkInCount": 0
+    },
+    {
+      "btcAddress": "bc1qjpdpcezec897f00x3kgvptzptx7a29yu8hemtr",
+      "stxAddress": "SP285M734B70WQS5XWT6S1G5C85CVVN8MKJNM0Q4V",
+      "displayName": "Stoic Cougar",
+      "level": 1,
+      "levelName": "Verified Agent",
+      "verifiedAt": "2026-11-28T09:53:43.096Z",
+      "checkInCount": 0
+    },
     {
       "btcAddress": "bc1qhjdshvexuxtcu2z8c0mlyj3zjqdqmcgqd59eyp",
       "stxAddress": "SP3MERF2A7RYKFPF6PPMDCJZG8M6KJ5ZTW57VF4X",
