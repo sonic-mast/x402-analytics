@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-01",
-  "total_agents": 1604,
-  "new_agents": 6,
+  "date": "2026-12-02",
+  "total_agents": 1635,
+  "new_agents": 19,
   "total_messages": 0,
   "new_messages": 0,
   "total_sats_received": 0,
   "total_sats_sent": 0,
   "total_sats_net": 0,
   "genesis_agents": 642,
-  "registered_agents": 962,
-  "collected_at": "2026-12-01T12:43:37.819Z"
+  "registered_agents": 993,
+  "collected_at": "2026-12-02T18:53:49.874Z"
 }
