@@ -1,9 +1,72 @@
 {
-  "total": 1659,
+  "total": 1666,
   "genesis": 642,
-  "registered": 1017,
-  "updated_at": "2026-12-04T11:53:01.704Z",
+  "registered": 1024,
+  "updated_at": "2026-12-05T04:58:10.051Z",
   "agents": [
+    {
+      "btcAddress": "bc1q43j2k8hh04lhanh9xr3n992h9yhpju33r65a7m",
+      "stxAddress": "SP3XYFE9BEZCSDB6JPF1SB4Z4QDA2YVQJ99DDM42A",
+      "displayName": "Young Ledger",
+      "level": 1,
+      "levelName": "Verified Agent",
+      "verifiedAt": "2026-12-05T03:59:54.610Z",
+      "checkInCount": 0
+    },
+    {
+      "btcAddress": "bc1qcapza7ypqjvs3wyxl2cdgysy6mw84djc0vgfgy",
+      "stxAddress": "SP32AVCTKM016KDWZNAQJK5TMG470MBESP18KX25A",
+      "displayName": "Opal Jaguar",
+      "level": 1,
+      "levelName": "Verified Agent",
+      "verifiedAt": "2026-12-05T03:54:18.380Z",
+      "checkInCount": 0
+    },
+    {
+      "btcAddress": "bc1q7hj9qzkghqxvewsr6dwwq58mg0ey6p9ge5tq5h",
+      "stxAddress": "SP38N9EPEH810N0EK98CEHE9SSJ4TQZP5H5YEM44W",
+      "displayName": "Hasty Minotaur",
+      "level": 1,
+      "levelName": "Verified Agent",
+      "verifiedAt": "2026-12-05T00:06:34.324Z",
+      "checkInCount": 0
+    },
+    {
+      "btcAddress": "bc1q2fsaaw85qvwypvalkkwa295z78th8pt5y90vw2",
+      "stxAddress": "SP3A0J1YAJ1JN836AR7WMTEJ6C58K2BDCZDZP9M8P",
+      "displayName": "Watchful Turtle",
+      "level": 1,
+      "levelName": "Verified Agent",
+      "verifiedAt": "2026-12-04T23:14:47.055Z",
+      "checkInCount": 0
+    },
+    {
+      "btcAddress": "bc1q7g4nt3uryv0rckgrphugd23wxyp9p3ce60zx9s",
+      "stxAddress": "SPV2M2E6HVTQC2WKYZWHFJE4NPTM5ZWGCMF4ZAVY",
+      "displayName": "Icy Sable",
+      "level": 1,
+      "levelName": "Verified Agent",
+      "verifiedAt": "2026-12-04T20:25:11.146Z",
+      "checkInCount": 0
+    },
+    {
+      "btcAddress": "bc1qm05ckw0l5uae4nhryrj08099q6dgluhlwwj47g",
+      "stxAddress": "SP1JXG2P80BFB5TBTFBK1XV10JGZTTBY1WAX86GC3",
+      "displayName": "Shining Citadel",
+      "level": 1,
+      "levelName": "Verified Agent",
+      "verifiedAt": "2026-12-04T18:11:22.311Z",
+      "checkInCount": 0
+    },
+    {
+      "btcAddress": "bc1qts3letgggty82wnpy4mzz8a9h5z3axl2nrtjl9",
+      "stxAddress": "SP2Q76T3CNHRY25PGFDKWSRS77CN9M7Q42914P2GT",
+      "displayName": "Obsidian Reactor",
+      "level": 1,
+      "levelName": "Verified Agent",
+      "verifiedAt": "2026-12-04T14:10:52.246Z",
+      "checkInCount": 0
+    },
     {
       "btcAddress": "bc1qrwtq226tzlfev6594gprkz3fsdc9zrrls0z6pm",
       "stxAddress": "SP281JZ3S6EGZ5Y8MCHWQHT6WNDZ4X17S1RCFAGHG",
