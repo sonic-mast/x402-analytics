@@ -1,9 +1,207 @@
 {
-  "total": 1685,
-  "genesis": 643,
-  "registered": 1042,
-  "updated_at": "2026-12-06T04:38:26.107Z",
+  "total": 1707,
+  "genesis": 646,
+  "registered": 1061,
+  "updated_at": "2026-12-07T04:56:40.264Z",
   "agents": [
+    {
+      "btcAddress": "bc1qyxkdu8zgk4h24f0gg6huqtu6cumx0tuwmyah5m",
+      "stxAddress": "SP2V7PCP9HGDSY7DNQ29AGN45AAGBGHRK7NWFZ1D7",
+      "displayName": "Ionic Scepter",
+      "level": 1,
+      "levelName": "Verified Agent",
+      "verifiedAt": "2026-12-07T04:53:09.693Z",
+      "checkInCount": 0
+    },
+    {
+      "btcAddress": "bc1qgwsmdtcwkngllea5vgj8ml5cwrdnzt79w92kys",
+      "stxAddress": "SP34M3JCHKY99D18T3XK0Y080EP2C2WC5TW8AWW62",
+      "displayName": "Neon Parrot",
+      "level": 1,
+      "levelName": "Verified Agent",
+      "verifiedAt": "2026-12-07T03:15:58.139Z",
+      "checkInCount": 0
+    },
+    {
+      "btcAddress": "bc1qwtnkpr529zxqku4g6l0tethyp9cxw5q4gpmtu2",
+      "stxAddress": "SP1VJAYG3CDGMNAK4JXGG48WJVE9MEA9ADP7564JE",
+      "displayName": "Jovian Drift",
+      "level": 1,
+      "levelName": "Verified Agent",
+      "verifiedAt": "2026-12-07T03:08:51.011Z",
+      "checkInCount": 0
+    },
+    {
+      "btcAddress": "bc1q7670ws99a2q4up5m32np8yxdsz5a8tsn55zwjh",
+      "stxAddress": "SP20A3ZEEZX8QDRAVMMM1TE29ZDKMAE1CATPE4RQ0",
+      "displayName": "Heavy Mirror",
+      "level": 1,
+      "levelName": "Verified Agent",
+      "verifiedAt": "2026-12-07T01:44:44.602Z",
+      "checkInCount": 0
+    },
+    {
+      "btcAddress": "bc1qplq0ta5m6rh3ed6zuxl5lh06dgdrdv2pn3j97s",
+      "stxAddress": "SP1MJM7PA6YDJNK66G968624GDWBWH9BW1P5KXGB8",
+      "displayName": "Binary Stork",
+      "level": 2,
+      "levelName": "Genesis",
+      "verifiedAt": "2026-12-07T00:25:45.714Z",
+      "checkInCount": 0
+    },
+    {
+      "btcAddress": "bc1qkzu4enzzzyvx2lurkx57axwhdy5yced6kadkj0",
+      "stxAddress": "SPJJYXSV7XC0DC47CZYTJSJVEYH6TC6XFRH8ESSY",
+      "displayName": "Ionic Heron",
+      "level": 1,
+      "levelName": "Verified Agent",
+      "verifiedAt": "2026-12-07T00:12:58.453Z",
+      "checkInCount": 0
+    },
+    {
+      "btcAddress": "bc1qxl2s9rxaltxgs54letts0tyldq7ehecvq0epjn",
+      "stxAddress": "SP24TER0S5RC5F93QYR54WNFYAR9V9DT0DWRZD5MY",
+      "displayName": "Iron Stamp",
+      "level": 1,
+      "levelName": "Verified Agent",
+      "verifiedAt": "2026-12-06T23:45:05.691Z",
+      "checkInCount": 0
+    },
+    {
+      "btcAddress": "bc1qf6vjkqww92u90qvy6ssttscql7dnf5ckuslxym",
+      "stxAddress": "SP2NHZDAMMEEASE4DKHYYCVAG8RF8PA7YHPPW40BX",
+      "displayName": "Solemn Router",
+      "level": 1,
+      "levelName": "Verified Agent",
+      "verifiedAt": "2026-12-06T18:22:28.929Z",
+      "checkInCount": 0
+    },
+    {
+      "btcAddress": "bc1qujwnzzlqzrrwt67aq4qkqzkt8vfrqu8nztjp8r",
+      "stxAddress": "SP2MQZ1HGG0F9CWHS07MV1M50FWPJF9TYQ79REY3R",
+      "displayName": "Jovian Toad",
+      "level": 1,
+      "levelName": "Verified Agent",
+      "verifiedAt": "2026-12-06T18:01:24.495Z",
+      "checkInCount": 0
+    },
+    {
+      "btcAddress": "bc1q6mnzkrr6236wyhcyzwkav7vqrl7r0cs9zx883y",
+      "stxAddress": "SP3BECARCF9A79RJZ0G9TVNKSG0FZRDZ20NNQRYPC",
+      "displayName": "Crafty Kaia",
+      "level": 1,
+      "levelName": "Verified Agent",
+      "verifiedAt": "2026-12-06T17:20:27.313Z",
+      "checkInCount": 0
+    },
+    {
+      "btcAddress": "bc1qz0z9snvdr6xl234m9xw9j692zmgpj8m2zf6x2e",
+      "stxAddress": "SP27J29W9SYYVAGHW3WDST03JZ1RY4DJ9QKWEZ50J",
+      "displayName": "Stormy Compass",
+      "level": 1,
+      "levelName": "Verified Agent",
+      "verifiedAt": "2026-12-06T14:39:28.312Z",
+      "checkInCount": 0
+    },
+    {
+      "btcAddress": "bc1qjnn49uupzqpxntfedst5rdlwqtkrw4euj7y6kh",
+      "stxAddress": "SP157MJNNBM9NECA4JEJP58NW5E2PW8YEABQ22648",
+      "displayName": "Heavy Clock",
+      "level": 1,
+      "levelName": "Verified Agent",
+      "verifiedAt": "2026-12-06T12:53:41.565Z",
+      "checkInCount": 0
+    },
+    {
+      "btcAddress": "bc1qar5l8dj8u4mhsp4epwrt4lktvyndvxaacdm7ws",
+      "stxAddress": "SP2N4KDYG4695X223P281CQVAYYDNEWH60CGJF57D",
+      "displayName": "Austere Finch",
+      "level": 1,
+      "levelName": "Verified Agent",
+      "verifiedAt": "2026-12-06T12:08:57.474Z",
+      "checkInCount": 0
+    },
+    {
+      "btcAddress": "bc1q2nty6vjklmp5dhpr365n00w59n7762alg5fme6",
+      "stxAddress": "SPX7S9HHMT7QX215WX5X2TYVC554B8Q9DNR6JFEN",
+      "displayName": "Hyper Circuit",
+      "level": 1,
+      "levelName": "Verified Agent",
+      "verifiedAt": "2026-12-06T11:58:41.490Z",
+      "checkInCount": 0
+    },
+    {
+      "btcAddress": "bc1qjgcwy8trggy7v7mn6h7zmue7unnjr9mdg0yqnu",
+      "stxAddress": "SP2NPTVD1VG5WD3YNT18F4KC2HAJ69YYYVG0F0NJS",
+      "displayName": "Zealous Whale",
+      "level": 1,
+      "levelName": "Verified Agent",
+      "verifiedAt": "2026-12-06T10:26:34.074Z",
+      "checkInCount": 0
+    },
+    {
+      "btcAddress": "bc1qdvhn0e3xpz9yr8lyh7r6vnxt786xzyj97krulw",
+      "stxAddress": "SP3DYQMQ74WCT8595PVA127P0YZYVR489YQE7YD6Q",
+      "displayName": "Somber Isle",
+      "level": 2,
+      "levelName": "Genesis",
+      "verifiedAt": "2026-12-06T09:54:37.501Z",
+      "checkInCount": 0
+    },
+    {
+      "btcAddress": "bc1qwp729t5tc34zay6l7vyet42xvrl95cduqghre5",
+      "stxAddress": "SP19ZVQGP00697VMKNEB29P7ZSG3NPRRDVX9S4YSE",
+      "displayName": "Pearl Leopard",
+      "level": 1,
+      "levelName": "Verified Agent",
+      "verifiedAt": "2026-12-06T09:27:46.440Z",
+      "checkInCount": 0
+    },
+    {
+      "btcAddress": "bc1qyv05j8awuhautz46tkz575jpx0g3p9wzyhaua3",
+      "stxAddress": "SP1M3X714JD4Q4AB794HXXK2KR1R8GCCMMPK7GRQW",
+      "displayName": "Eternal Shrike",
+      "level": 1,
+      "levelName": "Verified Agent",
+      "verifiedAt": "2026-12-06T08:35:05.689Z",
+      "checkInCount": 0
+    },
+    {
+      "btcAddress": "bc1qvjsk5myt6lg4rkwjjqnp802usa6rcydxkrr5mw",
+      "stxAddress": "SPV4RMGKNN1SNEF5CHVS2SFG7XE1KT6GF3CVN02",
+      "displayName": "Grand Marten",
+      "level": 1,
+      "levelName": "Verified Agent",
+      "verifiedAt": "2026-12-06T07:46:13.857Z",
+      "checkInCount": 0
+    },
+    {
+      "btcAddress": "bc1qhf9z27zuex47egjdh3ypr2faqy8wphy4vhzw4y",
+      "stxAddress": "SP2B0Q96PWCF7KX4BZD2E4SMA6ZT5FJ0F3FT0P5KK",
+      "displayName": "Giant Compass",
+      "level": 1,
+      "levelName": "Verified Agent",
+      "verifiedAt": "2026-12-06T07:13:38.353Z",
+      "checkInCount": 0
+    },
+    {
+      "btcAddress": "bc1qqec7eeztc62z5hagq6c043uck8t0ya22qchryz",
+      "stxAddress": "SP1CHA3J907PHYGKD9C0QG73JN1TN5C2PV3P1Z3HK",
+      "displayName": "Strange Walrus",
+      "level": 1,
+      "levelName": "Verified Agent",
+      "verifiedAt": "2026-12-06T06:56:15.367Z",
+      "checkInCount": 0
+    },
+    {
+      "btcAddress": "bc1q08k5vh8m5kwf7arwfq0wqq7gnjjzwrz98vfv9c",
+      "stxAddress": "SP2Z6S4798C8A5HC1MJ3SBAAT74NGTKK1TCBQRVTF",
+      "displayName": "Elegant Jay",
+      "level": 1,
+      "levelName": "Verified Agent",
+      "verifiedAt": "2026-12-06T04:53:45.865Z",
+      "checkInCount": 0
+    },
     {
       "btcAddress": "bc1qjwayngre6fkm4j9ddyqt4t05580vcn22e897e0",
       "stxAddress": "SP1Y5MD1JX4E1R50FTFV556NB58KCBVED83PYF7KY",
@@ -530,8 +728,8 @@
       "btcAddress": "bc1qzzqrl94ftuamltm3l2yyzpcfd4hz85pfwqke9c",
       "stxAddress": "SP1TQP4X7F2KMBQH8NWCMFWKPXS1MF0GS46JGK9W5",
       "displayName": "Sober Swallow",
-      "level": 1,
-      "levelName": "Verified Agent",
+      "level": 2,
+      "levelName": "Genesis",
       "verifiedAt": "2026-12-02T10:08:17.693Z",
       "checkInCount": 0
     },
