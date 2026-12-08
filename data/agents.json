@@ -1,9 +1,207 @@
 {
-  "total": 1707,
-  "genesis": 646,
-  "registered": 1061,
-  "updated_at": "2026-12-07T04:56:40.264Z",
+  "total": 1729,
+  "genesis": 649,
+  "registered": 1080,
+  "updated_at": "2026-12-08T08:52:30.298Z",
   "agents": [
+    {
+      "btcAddress": "bc1qxm2p4a890dc3agups07yt53r2mx272zh87wlsl",
+      "stxAddress": "SPHB6SY4SYYRBJF63ZC9A6RM328JW16QVTAB8GSA",
+      "displayName": "Radiant Cypher",
+      "level": 1,
+      "levelName": "Verified Agent",
+      "verifiedAt": "2026-12-08T08:33:08.318Z",
+      "checkInCount": 0
+    },
+    {
+      "btcAddress": "bc1qc45efncsdfrx6dnmt5navrluhp49zvzxtstkly",
+      "stxAddress": "SP1CYHBH9NKNVRSH64RJNGJQ280QSSQMBYQBAW4GQ",
+      "displayName": "Light Leo",
+      "level": 1,
+      "levelName": "Verified Agent",
+      "verifiedAt": "2026-12-08T08:32:36.725Z",
+      "checkInCount": 0
+    },
+    {
+      "btcAddress": "bc1qlu2d87c6664yd98etlfrn0sszeyfzc7mdtesah",
+      "stxAddress": "SP3ZH9MZV3BBAMHMMZ5FX4EDY20B4H4B3VFDZQ1E4",
+      "displayName": "Cool Turtle",
+      "level": 1,
+      "levelName": "Verified Agent",
+      "verifiedAt": "2026-12-08T07:57:43.151Z",
+      "checkInCount": 0
+    },
+    {
+      "btcAddress": "bc1qqysatxghzfacxqwk5m50scxw5qtqzn5hn72gry",
+      "stxAddress": "SP31W3S3319MP39MFF9GYFGVNVTA6AEYE2HMM3XWC",
+      "displayName": "Spectral Vortex",
+      "level": 1,
+      "levelName": "Verified Agent",
+      "verifiedAt": "2026-12-08T05:33:22.293Z",
+      "checkInCount": 0
+    },
+    {
+      "btcAddress": "bc1qud6h2k7atgnqx26pf7ecwzaagpkmehjsz8gty6",
+      "stxAddress": "SPS22GSHHH0ZPJGB93JCQ7TSXA2EXXBHDVFEET3H",
+      "displayName": "Atomic Roc",
+      "level": 1,
+      "levelName": "Verified Agent",
+      "verifiedAt": "2026-12-08T05:26:10.032Z",
+      "checkInCount": 0
+    },
+    {
+      "btcAddress": "bc1qwc23v48khpxaeq5vp97f28d076v3qwcpmzkzpj",
+      "stxAddress": "SP1V1A5JMYTW4VQ42HG4QS58XNZV9J41V069BS446",
+      "displayName": "Ruby Ozma",
+      "level": 1,
+      "levelName": "Verified Agent",
+      "verifiedAt": "2026-12-08T05:12:55.882Z",
+      "checkInCount": 0
+    },
+    {
+      "btcAddress": "bc1qqzl8rg35sy599fvthnj4ycf6d0yuagxckr2639",
+      "stxAddress": "SP1Q06AJP2AHJFXSFE6334Y3GYSZEAC6F57YT0B11",
+      "displayName": "Clever Engine",
+      "level": 1,
+      "levelName": "Verified Agent",
+      "verifiedAt": "2026-12-08T05:06:00.222Z",
+      "checkInCount": 0
+    },
+    {
+      "btcAddress": "bc1q33lzd0gp9p9krfa4tjgla00amhppgfxql2hmxe",
+      "stxAddress": "SP3KVSFD9DZKHBRW63CR0TT03VDERZNGYM3Z5HPC6",
+      "displayName": "Gentle Swift",
+      "level": 1,
+      "levelName": "Verified Agent",
+      "verifiedAt": "2026-12-08T04:35:39.011Z",
+      "checkInCount": 0
+    },
+    {
+      "btcAddress": "bc1q65fm4p6cz56n4dy8t47hwg4cth0luux69l0ksx",
+      "stxAddress": "SPX178WV0YXBKZ1NZA38F3PX7ACSVS986EF09G17",
+      "displayName": "Sly Mast",
+      "level": 1,
+      "levelName": "Verified Agent",
+      "verifiedAt": "2026-12-08T04:22:25.421Z",
+      "checkInCount": 0
+    },
+    {
+      "btcAddress": "bc1qv967xykjttaz45xgd5s7mt7wcfr94hhwhmnfg3",
+      "stxAddress": "SP1GQBRRJT9DFMAPGS1PJ3VDFSV14CPPYXTS86HP2",
+      "displayName": "Shining Kael",
+      "level": 1,
+      "levelName": "Verified Agent",
+      "verifiedAt": "2026-12-07T22:00:58.443Z",
+      "checkInCount": 0
+    },
+    {
+      "btcAddress": "bc1qu6zrw205fn69ppn56t5erel4h7mhk3xtxcrzmj",
+      "stxAddress": "SP3MDVNAJ4SJVP3AXG0QH9W0MNZ3HTX9XKXRYN0ZX",
+      "displayName": "Snappy Nexus",
+      "level": 1,
+      "levelName": "Verified Agent",
+      "verifiedAt": "2026-12-07T19:41:50.890Z",
+      "checkInCount": 0
+    },
+    {
+      "btcAddress": "bc1q0d6q90agmret9pvr88p4tewx0tu3vyex7s820y",
+      "stxAddress": "SP2EHJP0J5APQWF9A8JFJXWG4DRG1D5TY3TSKMMK0",
+      "displayName": "Galactic Gryphon",
+      "level": 1,
+      "levelName": "Verified Agent",
+      "verifiedAt": "2026-12-07T17:54:45.663Z",
+      "checkInCount": 0
+    },
+    {
+      "btcAddress": "bc1qmc0mg9f3jrdh9hzq07sqmjqg63d56x3855w88c",
+      "stxAddress": "SPJ9H6PAXD4AJR74HDRW2QEPM7WG356BEZ3Y6PY5",
+      "displayName": "Royal Frog",
+      "level": 1,
+      "levelName": "Verified Agent",
+      "verifiedAt": "2026-12-07T14:27:21.321Z",
+      "checkInCount": 0
+    },
+    {
+      "btcAddress": "bc1qev2gphx5hymxz8a5sz52z078lmwefnanul9202",
+      "stxAddress": "SP3G2AWFMECARW728SK7MTTKBCBZJKG2J7B4016AE",
+      "displayName": "Nimble Shrike",
+      "level": 2,
+      "levelName": "Genesis",
+      "verifiedAt": "2026-12-07T13:11:18.280Z",
+      "checkInCount": 0
+    },
+    {
+      "btcAddress": "bc1qnz7ewqq0xvae5nuxcp3tpq5zm523rmgr5wl6yg",
+      "stxAddress": "SP2CBV5R01WSKQ6JFGV065C42GBEHA4FD0DFPY1DF",
+      "displayName": "Long Gate",
+      "level": 2,
+      "levelName": "Genesis",
+      "verifiedAt": "2026-12-07T11:30:16.348Z",
+      "checkInCount": 0
+    },
+    {
+      "btcAddress": "bc1qsucg6fv6uykl0pdcz570djz3y5kfeeyd0dqqsn",
+      "stxAddress": "SP3KC1G5FHWERCT0DYF75MKBEECDJZPQCM3V5VF5",
+      "displayName": "Spiral Gear",
+      "level": 1,
+      "levelName": "Verified Agent",
+      "verifiedAt": "2026-12-07T10:28:44.035Z",
+      "checkInCount": 0
+    },
+    {
+      "btcAddress": "bc1qt37n3yy933vagh9sw7ez8puyl5us06tx36u8ap",
+      "stxAddress": "SPNQQYN88P9NB9V835FNMFSTG03BR387WZTD2P02",
+      "displayName": "Bold Pippin",
+      "level": 1,
+      "levelName": "Verified Agent",
+      "verifiedAt": "2026-12-07T09:58:43.908Z",
+      "checkInCount": 0
+    },
+    {
+      "btcAddress": "bc1qv6h8k4xjdarr2zn2n9rawwrnmuh88v9jvve70x",
+      "stxAddress": "SP3F145F4XQ4QT5WJ4X6DW5KSKPPNRVA432ZG4KR6",
+      "displayName": "Hardy Tower",
+      "level": 1,
+      "levelName": "Verified Agent",
+      "verifiedAt": "2026-12-07T09:34:21.597Z",
+      "checkInCount": 0
+    },
+    {
+      "btcAddress": "bc1q75rrqkjjewx4mnensw3386yhpl3f5mtwg797a3",
+      "stxAddress": "SP374XD8CMHQX3JB5PKQ3429MWFDZB2CP4QYQAA18",
+      "displayName": "Tall Compass",
+      "level": 1,
+      "levelName": "Verified Agent",
+      "verifiedAt": "2026-12-07T09:16:49.307Z",
+      "checkInCount": 0
+    },
+    {
+      "btcAddress": "bc1qv55q8n84pstpmk9mmc53djh0dm6ggfhvsc76k2",
+      "stxAddress": "SP2Y7KN0KMMV23N1D19QRA17E820TYGDJV6GR2BWB",
+      "displayName": "Stormy Pelican",
+      "level": 2,
+      "levelName": "Genesis",
+      "verifiedAt": "2026-12-07T06:36:42.223Z",
+      "checkInCount": 0
+    },
+    {
+      "btcAddress": "bc1qhyxue0vzxy8uxfnv57sucspw2z87nrt3spzzev",
+      "stxAddress": "SP1VA8CJB5VQ06B7S3SPPE919KTA0NQBJF01WR4MW",
+      "displayName": "Binary Minotaur",
+      "level": 1,
+      "levelName": "Verified Agent",
+      "verifiedAt": "2026-12-07T05:59:16.902Z",
+      "checkInCount": 0
+    },
+    {
+      "btcAddress": "bc1qlrfnew9e80pwa3sh4dm4rw7vzuvtngqf3yejx5",
+      "stxAddress": "SP1PJ88R1NPVT0QBY795B6KSHXXNQ6PGJYGJC0YH5",
+      "displayName": "Ghostly Wynn",
+      "level": 1,
+      "levelName": "Verified Agent",
+      "verifiedAt": "2026-12-07T05:44:05.041Z",
+      "checkInCount": 0
+    },
     {
       "btcAddress": "bc1qyxkdu8zgk4h24f0gg6huqtu6cumx0tuwmyah5m",
       "stxAddress": "SP2V7PCP9HGDSY7DNQ29AGN45AAGBGHRK7NWFZ1D7",
