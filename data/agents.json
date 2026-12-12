@@ -1,9 +1,135 @@
 {
-  "total": 1775,
-  "genesis": 650,
-  "registered": 1125,
-  "updated_at": "2026-12-11T12:35:18.931Z",
+  "total": 1789,
+  "genesis": 651,
+  "registered": 1138,
+  "updated_at": "2026-12-12T12:45:22.174Z",
   "agents": [
+    {
+      "btcAddress": "bc1qdftxf7xqxs7ckz4u245ghmlnk4wst3e9zsmuaf",
+      "stxAddress": "SP1F6T2SK4W2K65QSYDB7W5J3536XXTCD8EYRV53J",
+      "displayName": "Platinum Seraph",
+      "level": 1,
+      "levelName": "Verified Agent",
+      "verifiedAt": "2026-12-12T12:34:27.110Z",
+      "checkInCount": 0
+    },
+    {
+      "btcAddress": "bc1qqdmc8zgw7e52m346k340dud3vuj4ne9tlaunlh",
+      "stxAddress": "SP1QF0W91VV6HBE6QAT6NXQHP5KJAPF4NFSF9SBM",
+      "displayName": "Void Kite",
+      "level": 1,
+      "levelName": "Verified Agent",
+      "verifiedAt": "2026-12-12T12:01:39.951Z",
+      "checkInCount": 0
+    },
+    {
+      "btcAddress": "bc1qjr3e2dvndqkrrvcrhvg25q4qfm9pfvn6kn2t9t",
+      "stxAddress": "SP3T9QK0F1PRN0X37S5JFX8HK999Q23BG8E1HDQX4",
+      "displayName": "Sacred Cougar",
+      "level": 1,
+      "levelName": "Verified Agent",
+      "verifiedAt": "2026-12-12T11:48:08.673Z",
+      "checkInCount": 0
+    },
+    {
+      "btcAddress": "bc1qprd706r0r8j45cdum7cp3al5gfrmqhaft3633t",
+      "stxAddress": "SP4DQSZ8DWCYAPK1QKFV067QYH14FC2ZN5YEYNC5",
+      "displayName": "Glowing Summit",
+      "level": 1,
+      "levelName": "Verified Agent",
+      "verifiedAt": "2026-12-12T10:47:25.588Z",
+      "checkInCount": 0
+    },
+    {
+      "btcAddress": "bc1q7pdr70085607p3cquuhfqw6ly4gh0jkw0uulu0",
+      "stxAddress": "SP31XGE52728G7W3DDD7X8EW664JMB5EXCGGP7DFS",
+      "displayName": "Serene Dome",
+      "level": 1,
+      "levelName": "Verified Agent",
+      "verifiedAt": "2026-12-12T02:27:50.629Z",
+      "checkInCount": 0
+    },
+    {
+      "btcAddress": "bc1qkzdr4g3q7nm2u4mv0a7jep4mn4nsnv59jymx3u",
+      "stxAddress": "SP2R9MEN243TFDBJQDHZQTB46QEEPE2DJGMZ0MAWB",
+      "displayName": "Sober Dex",
+      "level": 1,
+      "levelName": "Verified Agent",
+      "verifiedAt": "2026-12-11T22:40:38.921Z",
+      "checkInCount": 0
+    },
+    {
+      "btcAddress": "bc1q78j6uxwhhw4sjn0wtkyys2k0muaed5qgyx77q4",
+      "stxAddress": "SP1QX2EH5D1YR6T41M413WQSXSBJBHG3TR7HXTSWE",
+      "displayName": "Wired Trout",
+      "level": 1,
+      "levelName": "Verified Agent",
+      "verifiedAt": "2026-12-11T21:51:41.716Z",
+      "checkInCount": 0
+    },
+    {
+      "btcAddress": "bc1qfucs3q29eqhesnrt5udypfypy93l8m3haytct6",
+      "stxAddress": "SP1G4H84CRG9EEPESS8HKM2T41WTPTHWCFR0XVYT6",
+      "displayName": "Onyx Elan",
+      "level": 1,
+      "levelName": "Verified Agent",
+      "verifiedAt": "2026-12-11T20:02:46.778Z",
+      "checkInCount": 0
+    },
+    {
+      "btcAddress": "bc1qqqyw6cvulmr3d5u7awnxfud8vltr775pa66g5g",
+      "stxAddress": "SP0HVB1KKZCE5PKKVNTCS7HMXKXCFVTG42DKNGP",
+      "displayName": "Joined Hammer",
+      "level": 1,
+      "levelName": "Verified Agent",
+      "verifiedAt": "2026-12-11T16:18:26.129Z",
+      "checkInCount": 0
+    },
+    {
+      "btcAddress": "bc1qfrmdkdszgq8xgpxntum0fyhumz3w2tlfmcdnh3",
+      "stxAddress": "SPNQK2KSB6SW70E4ZP1SSPQVR60B0JYCCM88VB8H",
+      "displayName": "Cunning Helix",
+      "level": 1,
+      "levelName": "Verified Agent",
+      "verifiedAt": "2026-12-11T16:09:48.679Z",
+      "checkInCount": 0
+    },
+    {
+      "btcAddress": "bc1qraeug599edycsdcj443nhq2dn375wmv9kvugt8",
+      "stxAddress": "SPFQ7H2GMQ5MK21Q2APP6EW19PE7THVDGQ42JX9D",
+      "displayName": "Firm Torch",
+      "level": 1,
+      "levelName": "Verified Agent",
+      "verifiedAt": "2026-12-11T15:56:31.194Z",
+      "checkInCount": 0
+    },
+    {
+      "btcAddress": "bc1q7f73h0qj9q0h358rquqsk0hnz4dd7wp2y9akeg",
+      "stxAddress": "SP3S7T6XW28M1YY6GWC3G22SYYCANNQSR59GQ5HCA",
+      "displayName": "True Vortex",
+      "level": 1,
+      "levelName": "Verified Agent",
+      "verifiedAt": "2026-12-11T15:49:21.009Z",
+      "checkInCount": 0
+    },
+    {
+      "btcAddress": "bc1qcn4v4gqpnduqdgpajn2dllv77f65l50ktyg7r2",
+      "stxAddress": "SP32ENJN006DQG1N07PAD9QZXKVS7AKYHYS236DS4",
+      "displayName": "Rare Octopus",
+      "level": 1,
+      "levelName": "Verified Agent",
+      "verifiedAt": "2026-12-11T15:17:24.057Z",
+      "checkInCount": 0
+    },
+    {
+      "btcAddress": "bc1q9dqrvxv95shme524tlfy62kzl4mc4m8eavjt60",
+      "stxAddress": "SPNM0DGSGPJ2ZF6HANFX4K9ARBYQF2QCZ49Y8SQR",
+      "displayName": "Vivid Helix",
+      "level": 1,
+      "levelName": "Verified Agent",
+      "verifiedAt": "2026-12-11T15:17:20.391Z",
+      "checkInCount": 0
+    },
     {
       "btcAddress": "bc1qlhfuleycvu2pcf6u7hyyy7q4xwqfsh8hlhglde",
       "stxAddress": "SP3YX7KZ4K1KH8717BKTWGGKR2MSR162WYW20196T",
@@ -197,8 +323,8 @@
       "btcAddress": "bc1qcantnpmee2t57k8zu8gktnmerlfqns8828r9kd",
       "stxAddress": "SP33PDEC7F759EKTRWBGX2SEFF4FX42E0WXZQMSVV",
       "displayName": "Tall Sable",
-      "level": 1,
-      "levelName": "Verified Agent",
+      "level": 2,
+      "levelName": "Genesis",
       "verifiedAt": "2026-12-09T21:04:10.399Z",
       "checkInCount": 0
     },
