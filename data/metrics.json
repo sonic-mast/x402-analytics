@@ -1,18 +1,5 @@
 [
   {
-    "date": "2026-10-28",
-    "total_agents": 1307,
-    "new_agents": 1,
-    "total_messages": 65,
-    "new_messages": 0,
-    "total_sats_received": 6535,
-    "total_sats_sent": 0,
-    "total_sats_net": 6535,
-    "genesis_agents": 612,
-    "registered_agents": 695,
-    "collected_at": "2026-10-28T02:50:56.161Z"
-  },
-  {
     "date": "2026-10-29",
     "total_agents": 1309,
     "new_agents": 0,
@@ -778,5 +765,18 @@
     "genesis_agents": 661,
     "registered_agents": 1322,
     "collected_at": "2026-12-26T03:39:32.498Z"
+  },
+  {
+    "date": "2026-12-27",
+    "total_agents": 2004,
+    "new_agents": 3,
+    "total_messages": 200,
+    "new_messages": 200,
+    "total_sats_received": 20040,
+    "total_sats_sent": 0,
+    "total_sats_net": 20040,
+    "genesis_agents": 661,
+    "registered_agents": 1343,
+    "collected_at": "2026-12-27T03:10:20.920Z"
   }
 ]
